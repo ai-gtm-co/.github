@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' 'self' file:; font-src data:; script-src 'unsafe-inline'; img-src 'self' file: data:; form-action 'none'; base-uri 'none'">
+<title>ai-gtm.co · Handbook</title>
+<style>
+:root{color-scheme:light dark;--paper:white;--ink:#16303a;--sub:#48616b;--soft:#f1f6f7;--rule:#d4e1e3;--link:#075b76;--accent:#006750;--focus:#ae431e}
+@media(prefers-color-scheme:dark){:root{--paper:#101820;--ink:#ebf3f5;--sub:#b5c7cd;--soft:#1b2933;--rule:#344b58;--link:#89d7ff;--accent:#9de5c8;--focus:#ffab87}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.61 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{border-bottom:1px solid var(--rule)}.head,.layout{max-width:1260px;margin:auto;padding-inline:clamp(16px,4vw,50px)}
+.head{min-height:68px;display:flex;gap:14px;align-items:center;justify-content:space-between;padding-block:13px;flex-wrap:wrap}
+.head a{font-weight:650;font-size:18px;text-decoration:none}.head a:first-child{color:var(--ink)}.head a:last-child{font-size:15px}
+.layout{display:grid;grid-template-columns:242px minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start;padding-top:30px}
+aside{position:sticky;top:18px;max-height:calc(100dvh - 36px);overflow:auto;scrollbar-width:thin;padding:0 10px 8px 4px}
+nav{display:grid;gap:3px;margin:15px 0}
+nav a{font-size:15px;line-height:1.3;color:var(--sub);text-decoration:none;padding:9px 10px;border-radius:4px}
+nav a:hover,nav a[aria-current]{background:var(--soft);color:var(--accent)}nav a[aria-current]{font-weight:700;box-shadow:inset 3px 0 var(--accent)}
+input{font:inherit;font-size:16px;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:5px;min-width:0;width:100%;padding:10px 12px}
+label{font-weight:600;font-size:15px;display:block;margin:3px 0 8px}.nothing{color:var(--sub);font-size:15px}
+main{min-width:0;max-width:866px}article{padding-bottom:45px;overflow-wrap:anywhere;outline:none}article:focus-visible{outline:0}
+a{color:var(--link);text-underline-offset:3px}p{margin:1em 0}picture{display:block}picture img{display:block;width:100%;height:auto;border-radius:5px}
+h1:has(picture){margin:0}h1:has(picture)+p a{font-size:15px;display:inline-block;margin:2px 0}
+h1,h2,h3,h4{letter-spacing:-.023em;text-wrap:balance;line-height:1.2;margin:1.6em 0 .55em}
+h1{margin-top:0;font-size:clamp(29px,4vw,42px)}h2{border-bottom:1px solid var(--rule);padding-bottom:11px;font-size:clamp(22px,2.25vw,29px)}h3{font-size:21px}
+pre,code{font-family:Consolas,monospace;font-size:.9em}code{background:var(--soft);word-break:normal;white-space:normal;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;word-break:break-word;background:#102a37;color:#e6f7f2;padding:18px 21px;line-height:1.47;border-radius:6px}
+pre code{white-space:pre-wrap;background:none;padding:0;font-size:1em}blockquote{margin:24px 0;padding:9px 17px;color:var(--sub);border-left:3px solid var(--accent)}
+.table{max-width:100%;overflow:auto;margin:16px 0}table{border-collapse:collapse;font-size:16px;width:100%;text-align:left;line-height:1.46}
+th,td{border:1px solid var(--rule);vertical-align:top;padding:10px 12px;min-width:108px}th{background:var(--soft)}td:first-child{font-weight:550}
+li{margin:8px 0}ul,ol{padding-left:1.35em}
+.raw{border-top:1px solid var(--rule);padding:16px 0;color:var(--sub);font-size:15px}
+button{border:1px solid var(--rule);color:var(--link);background:var(--paper);border-radius:5px;font:inherit;min-height:44px;padding:5px 12px;cursor:pointer}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+[hidden],.mobile{display:none!important}
+@media(max-width:920px){.layout{grid-template-columns:1fr;padding-top:16px;gap:12px;margin:auto;max-width:820px}.mobile{display:block!important}aside{position:static;max-height:none;padding:0;overflow:visible}.enhanced aside:not(.open) .contents{display:none}body{font-size:16px}pre{padding:14px}nav a{min-height:42px}.head a:first-child{font-size:17px}.head{gap:6px 14px}.head a:last-child{font-size:14px}}
+@media print{aside,header,.raw{display:none}.layout{display:block}article{break-after:page}pre{color:black;background:white}}
+</style><link rel="stylesheet" href="design/fonts.css"><link rel="stylesheet" href="design/theme.css"></head>
+<body class="manual"><header><div class="head"><a href="#doc-readme">ai-gtm.co</a><a href="Review.html">Explore the case</a></div></header>
+<div class="layout"><aside><button class="mobile" aria-expanded="false" aria-controls="contents">Find a guide</button><div id="contents" class="contents">
+<label for="find">Search this handbook</label><input id="find" type="search" autocomplete="off" placeholder="Topic or field name">
+<nav aria-label="Handbook"><a href="#doc-readme">Overview</a>
+<a href="#doc-design--readme">Type and illustrations</a>
+<a href="#doc-practice">ai-gtm.co</a>
+<a href="#doc-review">Three checks before the meeting</a>
+<a href="#doc-teams">Which question does your team own?</a>
+<a href="#doc-work">Four worked decisions</a></nav><p role="status" class="nothing" hidden>No matching guides. Try another term.</p></div></aside>
+<main><article id="doc-readme" tabindex="-1" aria-label="Overview"><h1><picture>  <source media="(max-width: 600px)" srcset="images/overview-small.svg">  <img src="images/overview.svg" width="1200" alt="ai-gtm.co. Local revenue engineering tools. Follow a signal from acquisition to review."></picture></h1>
+<p><a href="#doc-teams"><strong>Choose a team</strong></a>   ·   <a href="#doc-work">Four worked decisions</a>   ·   <a href="#doc-readme___what-really-moved-on-friday">Reconcile a close</a>   ·   <a href="#doc-practice">Practice cases</a></p>
+<p><strong>Start with a decision your team has to make this week.</strong> Revenue Skills includes 116 runnable checks, five human procedures and 29 playbooks. The eight <a href="#doc-teams">team packs</a> let you take only the folders your team needs.</p>
+<p><a href="https://github.com/ai-gtm-co/revenue-skills">Open Revenue Skills</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/releases/tag/v0.3.0">Download the library or a team pack</a></p>
+<h2 id="doc-readme___what-really-moved-on-friday">What really moved on Friday?</h2>
+<p>Reported pipeline increased by <strong>$5,922.99</strong>. The reporting team also started including discovery. How much growth would last Friday’s rules have shown?</p>
+<picture>  <source media="(max-width: 600px)" srcset="images/decision-small.svg">  <img src="images/decision.svg" width="940" alt="New deals $5,500. Resized deals minus $1,377.01. Movement $4,122.99 and a $1,800 rule change."></picture>
+<p>Hold the opening rule fixed. New deals added $5,500 and existing ones shrank by $1,377.01. That leaves <strong>$4,122.99 of movement</strong>. The changed definition accounts for the remaining $1,800. Keep a separate €75.19 exception with its owner until the original record is found.</p>
+<p><a href="Review.html">Change the rule offline</a> · <a href="#doc-review">Compare two rules on a separate example</a></p>
+<h2 id="doc-readme___four-places-to-start">Four places to start</h2>
+<div class="table" tabindex="0"><table><thead><tr><th>Question</th><th>Worked decision</th></tr></thead><tbody><tr><td>Would a missing row make an audit look cleaner?</td><td><a href="https://github.com/ai-gtm-co/revenue-skills">Revenue Skills</a> reconciles five warnings to two accounts and $470 of exposure.</td></tr><tr><td>Which version of the close did the team sign?</td><td><a href="https://github.com/ai-gtm-co/weekly-close">Weekly Close</a> separates business movement from a change in definition.</td></tr><tr><td>Did a correction remove a marketing stop?</td><td><a href="https://github.com/ai-gtm-co/reply-desk">Reply Desk</a> keeps the stop when a buyer changes 41 seats to nine.</td></tr><tr><td>Should a challenger replace the ranking?</td><td><a href="https://github.com/ai-gtm-co/forecast-backtest">Forecast Backtest</a> tests the same weekly capacity and carries unresolved outcomes into the comparison.</td></tr></tbody></table></div>
+<h2 id="doc-readme___bring-your-own-evidence">Bring your own evidence</h2>
+<p>The library works on local files. For structured checks, map the columns you have, declare the unit for each amount, and reconcile against a roster from a separate owner. Share the decision privately. The meeting agenda flags missing checks without counting the same commercial exposure twice.</p>
+<p>The worked cases are fictional. A completed calculation still needs an owner. Download the profile files to try the interactive example or <a href="Handbook.html">search the handbook</a>. <a href="#doc-design--readme">Design credits</a></p><p class="raw"><a href="README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-design--readme" tabindex="-1" aria-label="Type and illustrations"><h1 id="doc-design--readme___type-and-illustrations">Type and illustrations</h1>
+<p>The original portfolio and Motive Graph drawings use the same ink, cobalt and paper palette as the sites. The drawings and marks retain their own ownership.</p>
+<p>The embedded typefaces come with their own terms. Read the notices for <a href="design/geist-OFL.txt">Geist</a>, <a href="design/ibm-plex-mono-OFL.txt">IBM Plex Mono</a> and <a href="design/newsreader-OFL.txt">Newsreader</a>.</p><p class="raw"><a href="design/README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-practice" tabindex="-1" aria-label="ai-gtm.co"><h1 id="doc-practice___ai-gtmco">ai-gtm.co</h1>
+<p><strong>Practice on fictional deals. These figures describe a worked example.</strong></p>
+<p><strong>The pipeline report is up $6,000. Did the business grow?</strong></p>
+<p>A manager changed the dashboard to include discovery deals. Recalculate both weeks before explaining the change.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Same two deals</th><th>Previous</th><th>Current</th><th>Comparable movement</th></tr></thead><tbody><tr><td>Qualified only</td><td>$12,000</td><td>$10,000</td><td>−$2,000</td></tr><tr><td>Include discovery</td><td>$15,000</td><td>$18,000</td><td>+$3,000</td></tr></tbody></table></div>
+<p>The dashboard compares the top left with the bottom right. Using the old rule first gives −$2,000 of movement and +$8,000 from the rule change. Switching first gives +$3,000 from the rule and +$3,000 of movement. Both explain the headline. Neither tells you what caused the change.</p>
+<h2 id="doc-practice___choose-a-review">Choose a review</h2>
+<ul><li><strong>Reporting owner</strong> · <a href="#doc-review___reconcile-the-week">Check both paths and break the comparison</a></li><li><strong>Research lead</strong> · <a href="#doc-review___review-the-source">Separate a missing page from a withdrawal</a></li><li><strong>Experiment lead</strong> · <a href="#doc-review___challenge-the-assignment">Find the shared parent before looking at lift</a></li></ul>
+<h2 id="doc-practice___bring-a-counterexample">Bring a counterexample</h2>
+<p>Use an invented case with one changed field, an expected decision and a reason. Include the units, time boundary and what would let a reviewer resume. Exclude real exports, names, credentials and account links. These worked examples require no login or model.</p><p class="raw"><a href="practice.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-review" tabindex="-1" aria-label="Three checks before the meeting"><h1 id="doc-review___three-checks-before-the-meeting">Three checks before the meeting</h1>
+<p><strong>All accounts, movements and controls in this exercise are fictional.</strong></p>
+<h2 id="doc-review___reconcile-the-week">Reconcile the week</h2>
+<p>D17 stays qualified and falls from $12,000 to $10,000. D42 stays in discovery and rises from $3,000 to $8,000. Use integer cents and count each deal once per snapshot. The current discovery amount enters the $6,000 headline when the rule changes last. The previous discovery amount enters if the rule changes first.</p>
+<p>Remove D42 from the earlier file. A missing row could mean an incomplete export. Withhold both decompositions until the source owner confirms a complete, comparable population. For this case, the difference between the two movements is $5,000. It is already in each explanation.</p>
+<h2 id="doc-review___review-the-source">Review the source</h2>
+<p>A page supported a visit at the East site. A timeout makes its current state unknown. Keep the earlier citation in the history and pause the draft. An explicit withdrawal naming that citation retires it. An independent West claim remains usable within its own scope. A later East qualification requires another review.</p>
+<h2 id="doc-review___challenge-the-assignment">Challenge the assignment</h2>
+<p>Treat the letters below as invented branches. The two arms have the same size.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Parent</th><th>Existing process</th><th>Proposed process</th></tr></thead><tbody><tr><td>One</td><td>A</td><td>B</td></tr><tr><td>Two</td><td>C, D</td><td>—</td></tr><tr><td>Three</td><td>—</td><td>E, F</td></tr></tbody></table></div>
+<p>Branches A and B share a parent. Stop the parent-level comparison before reading results. Regroup by the actual decision unit and check whether each segment has support in both arms. Three parents can be too few even after fixing overlap. Keep the negative finding if no defensible comparison remains.</p>
+<h2 id="doc-review___maintain-the-check">Maintain the check</h2>
+<p>When a source or definition changes, keep the earlier version, record the change and repeat the broken case as well as the passing case. Give the handoff to the person who owns the source or assignment. No example grants permission to contact a customer.</p>
+<p><a href="#doc-readme">Return to the weekly review</a></p><p class="raw"><a href="review.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-teams" tabindex="-1" aria-label="Which question does your team own?"><h1 id="doc-teams___which-question-does-your-team-own">Which question does your team own?</h1>
+<p><a href="#doc-readme">Profile</a> · <a href="#doc-work">Worked decisions</a> · <a href="Review.html">Change the definition offline</a></p>
+<p>The library organizes 121 skills into eight packs. The 29 playbooks connect the 116 runnable checks. Five additional procedures require human judgment. Choose the smallest pack that addresses your current problem.</p>
+<p>In a complete copy of Revenue Skills, run the commands below from its root. The profile itself contains the field notes.</p>
+<pre><code>python -I -B -S gtm.py pack
+python -I -B -S gtm.py pack migration --to ../crm-review</code></pre>
+<h2 id="doc-teams___crm-migration-and-data-quality">CRM migration and data quality</h2>
+<p><strong>Can the team switch systems without changing account ownership or dropping an event?</strong></p>
+<p>Bring a source export, a staged export, a separately prepared roster and the site crosswalk. Pause cutover when a population, site or replay cannot be reconciled.</p>
+<p>This pack includes 11 skills. Start with CRM cutover, revenue data incident, account research triage.</p>
+<pre><code>python -I -B -S gtm.py pack migration</code></pre>
+<h2 id="doc-teams___inbound-and-territory-operations">Inbound and territory operations</h2>
+<p><strong>Can the right owner act before the original deadline?</strong></p>
+<p>Bring dated arrivals, available territories, access decisions, delivery records and the original response clock. Keep the restriction in force if reachability, permission or ownership is unclear.</p>
+<p>This pack includes 14 skills. Start with inbound response and routing, from signal to sales owner, inbound response coverage.</p>
+<pre><code>python -I -B -S gtm.py pack inbound</code></pre>
+<h2 id="doc-teams___demand-generation-and-lifecycle">Demand generation and lifecycle</h2>
+<p><strong>Which campaigns deserve another dollar once the conversion window closes?</strong></p>
+<p>Bring spend, audience membership, exclusions, delivery receipts, conversion history and the attribution window. Withhold the rate if exposure, eligibility or the observation window is incomplete.</p>
+<p>This pack includes 17 skills. Start with acquisition quality, campaign decision review, campaign allocation, conversion correction review.</p>
+<pre><code>python -I -B -S gtm.py pack growth</code></pre>
+<h2 id="doc-teams___sales-engineering-and-enablement">Sales engineering and enablement</h2>
+<p><strong>Can a seller make this claim to this account and still deliver the promised demo?</strong></p>
+<p>Bring the buyer brief, permitted source editions, cited claims and current specialist availability. Withhold unsupported claims. Recheck permissions and capacity before making a commitment.</p>
+<p>This pack includes 21 skills. Start with buying committee review, specialist scheduling, product claims and localization, sales enablement evidence, customer reference selection.</p>
+<pre><code>python -I -B -S gtm.py pack sales</code></pre>
+<h2 id="doc-teams___pipeline-and-forecast-management">Pipeline and forecast management</h2>
+<p><strong>Would the forecast survive the data cutoff and the same staffing budget?</strong></p>
+<p>Bring dated opportunity snapshots, stage policies, staffing limits and historical rate vintages. Rebuild the comparison if any information arrived after its stated cutoff.</p>
+<p>This pack includes 13 skills. Start with pipeline and forecast, territory and forecast review, forecast reconstruction.</p>
+<pre><code>python -I -B -S gtm.py pack forecast</code></pre>
+<h2 id="doc-teams___deal-desk-and-revenue-accounting">Deal desk and revenue accounting</h2>
+<p><strong>Which offer fits the constraints, and what should finance reconcile after booking?</strong></p>
+<p>Bring time-limited approvals, contribution, fulfillment capacity, billing schedules, cash receipts and contract changes. Escalate expired terms and separate booked, billed, collected and recognized amounts.</p>
+<p>This pack includes 16 skills. Start with quote to commission, month-end close, subscription economics, discovery under a deadline.</p>
+<pre><code>python -I -B -S gtm.py pack commercial</code></pre>
+<h2 id="doc-teams___renewal-and-expansion">Renewal and expansion</h2>
+<p><strong>Where does a renewal need intervention before a commercial exception becomes necessary?</strong></p>
+<p>Bring the renewal calendar, usage, onboarding evidence, entitlement history and permitted concessions. Hold an expansion recommendation if identity, contract scope or the renewal baseline is unresolved.</p>
+<p>This pack includes 13 skills. Start with activation to renewal, renewal concessions, lifecycle and revenue measurement.</p>
+<pre><code>python -I -B -S gtm.py pack retention</code></pre>
+<h2 id="doc-teams___revenue-data-and-automation">Revenue data and automation</h2>
+<p><strong>Can a workflow absorb late data, retries and manual review within its capacity?</strong></p>
+<p>Bring partition inventories, event and shipment keys, delivery evidence, staffing rates and workload estimates. Stop the backfill when coverage or idempotency is unproven. Budget for human rework separately.</p>
+<p>This pack includes 16 skills. Start with warehouse repair, fulfillment and weekly reporting, workflow economics, capacity and experiment design.</p>
+<pre><code>python -I -B -S gtm.py pack data</code></pre>
+<p>Take one pack at a time. A single check can reveal a problem without establishing its cause. Verify the business definition and the decision owner before using the result.</p><p class="raw"><a href="teams.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-work" tabindex="-1" aria-label="Four worked decisions"><h1 id="doc-work___four-worked-decisions">Four worked decisions</h1>
+<p><a href="#doc-readme">Profile</a> · <a href="Review.html">Interactive example</a> · <a href="#doc-practice">Additional scenarios</a></p>
+<p>Use the questions before reading the answer. Every example uses fictional data. The cases use separate records and assumptions.</p>
+<h2 id="doc-work___revenue-skills">Revenue Skills</h2>
+<p><strong>Which accounts need a data steward?</strong></p>
+<p>A4 and A5 share an external key after case normalization. They carry $250 and $220 of exposure. The rows have several defects.</p>
+<p><strong>Decision</strong></p>
+<p>Count $470 once. Keep both rows and verify identity, permission and coverage before acting.</p>
+<p><strong>Change one input</strong></p>
+<p>Remove one row and compare against the independent roster. A warning can disappear when the input becomes incomplete.</p>
+<h2 id="doc-work___weekly-close">Weekly Close</h2>
+<p><strong>What changed on the same reporting rule?</strong></p>
+<p>New deals add $5,500. Existing deals shrink by $1,377.01. The report also starts including discovery.</p>
+<p><strong>Decision</strong></p>
+<p>Report $4,122.99 of movement at the old definition and $1,800 of definition change. Separately investigate the missing €75.19.</p>
+<p><strong>Change one input</strong></p>
+<p>Apply the new rule to both weeks. The comparable movement becomes $4,923.00. Say which rule the meeting uses.</p>
+<h2 id="doc-work___reply-desk">Reply Desk</h2>
+<p><strong>What survives a corrected seat count?</strong></p>
+<p>A buyer asks about 41 seats, corrects the count to nine and asks to stop marketing. Single sign-on still matters.</p>
+<p><strong>Decision</strong></p>
+<p>The illustrative plan moves from $420 to $159 per month. Preserve the stop instruction independently. Require evidence that a provider actually applied it.</p>
+<p><strong>Change one input</strong></p>
+<p>Withdraw access to the supporting message. Hold the unsupported suggestion without restarting marketing.</p>
+<h2 id="doc-work___forecast-backtest">Forecast Backtest</h2>
+<p><strong>Should the challenger replace the forecast ranking?</strong></p>
+<p>The challenger finds two early wins. The baseline finds two later wins at the same review budget.</p>
+<p><strong>Decision</strong></p>
+<p>The overall result is tied at two captured wins each. Unresolved outcomes leave the incremental range between minus one and zero. Keep the decision open.</p>
+<p><strong>Change one input</strong></p>
+<p>Hide later outcomes from the early decision. Compare the same populations, capacity and cutoffs before scoring either method.</p>
+<h2 id="doc-work___keep-exploring">Keep exploring</h2>
+<p>Try a second pipeline example, a source correction and a routing disagreement. <a href="#doc-practice">Open the field notes</a> or <a href="#doc-review">follow the decision</a>.</p><p class="raw"><a href="work.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article></main></div>
+<script>
+const pages=[...document.querySelectorAll('article')], items=[...document.querySelectorAll('nav a')]
+const aside=document.querySelector('aside'), menu=aside.querySelector('button'), search=document.querySelector('#find')
+const index=pages.map((p,i)=>(items[i].textContent+' '+p.textContent).toLowerCase())
+function filter(){
+  const words=search.value.toLowerCase().trim().split(/\s+/)
+  items.forEach((item,i)=>{item.hidden=!words.every(w=>index[i].includes(w))})
+  document.querySelector('.nothing').hidden=items.some(el=>!el.hidden)
+}
+function setMenu(open){
+  aside.classList.toggle('open',open)
+  menu.setAttribute('aria-expanded',String(open))
+  if(open) search.focus()
+}
+function display(focus){
+  const target=document.getElementById(location.hash.slice(1))||pages[0]
+  const here=target.closest('article')||pages[0]
+  setMenu(false)
+  if(search.value){search.value="";filter()}
+  items.forEach((a,i)=>{
+    pages[i].hidden=pages[i]!==here
+    if (pages[i]===here) a.setAttribute('aria-current','page')
+    else a.removeAttribute('aria-current')
+  })
+  if (focus) here.focus({preventScroll:true})
+  if(here===target) window.scrollTo(0,0)
+  else target.scrollIntoView()
+}
+search.addEventListener('input',filter)
+menu.addEventListener('click',()=>setMenu(!aside.classList.contains('open')))
+aside.addEventListener('keydown',e=>{if(e.key==='Escape'&&aside.classList.contains('open')){setMenu(false);menu.focus()}})
+document.addEventListener('click',e=>{
+  const link=e.target.closest('a')
+  if (link&&link.hash&&link.hash===location.hash&&link.pathname===location.pathname) display(true)
+})
+window.addEventListener('hashchange',()=>display(true))
+document.documentElement.classList.add('enhanced')
+display(false)
+</script></body></html>
