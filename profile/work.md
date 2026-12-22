@@ -1,8 +1,8 @@
-# Four worked decisions
+# Four reviews for a revenue team
 
-[Profile](README.md) · [Interactive example](Review.html) · [Additional scenarios](practice.md)
+[Profile](README.md) · [Offline case](Review.html) · [Additional scenarios](practice.md)
 
-Use the questions before reading the answer. Every example uses fictional data. The cases use separate records and assumptions.
+Start with the decision, then compare the output to the underlying records. Each case uses a separate fictional population. The links lead to the input contract, a saved result and the implementation.
 
 ## Revenue Skills
 
@@ -10,13 +10,11 @@ Use the questions before reading the answer. Every example uses fictional data. 
 
 A4 and A5 share an external key after case normalization. They carry $250 and $220 of exposure. The rows have several defects.
 
-**Decision**
+**Decision.** Count $470 once. Keep both rows and verify identity, permission and coverage before acting.
 
-Count $470 once. Keep both rows and verify identity, permission and coverage before acting.
+**Change one input.** Remove one row and compare against the independent roster. A warning can disappear when the input becomes incomplete.
 
-**Change one input**
-
-Remove one row and compare against the independent roster. A warning can disappear when the input becomes incomplete.
+[Map your inputs](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/bring-your-data.md) &nbsp; · &nbsp; [Read the output](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/example-decision.json) &nbsp; · &nbsp; [Projection logic](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/intake.py)
 
 ## Weekly Close
 
@@ -24,13 +22,11 @@ Remove one row and compare against the independent roster. A warning can disappe
 
 New deals add $5,500. Existing deals shrink by $1,377.01. The report also starts including discovery.
 
-**Decision**
+**Decision.** Report $4,122.99 of movement at the old definition and $1,800 of definition change. Separately investigate the missing €75.19.
 
-Report $4,122.99 of movement at the old definition and $1,800 of definition change. Separately investigate the missing €75.19.
+**Change one input.** Apply the new rule to both weeks. The comparable movement becomes $4,923.00. Say which rule the meeting uses.
 
-**Change one input**
-
-Apply the new rule to both weeks. The comparable movement becomes $4,923.00. Say which rule the meeting uses.
+[Map your inputs](https://github.com/ai-gtm-co/weekly-close/blob/main/docs/bring-your-data.md) &nbsp; · &nbsp; [Read the output](https://github.com/ai-gtm-co/weekly-close/blob/main/docs/example-decision.json) &nbsp; · &nbsp; [Bridge calculation](https://github.com/ai-gtm-co/weekly-close/blob/main/cases/weekly/bridge.py)
 
 ## Reply Desk
 
@@ -38,13 +34,11 @@ Apply the new rule to both weeks. The comparable movement becomes $4,923.00. Say
 
 A buyer asks about 41 seats, corrects the count to nine and asks to stop marketing. Single sign-on still matters.
 
-**Decision**
+**Decision.** The illustrative plan moves from $420 to $159 per month. Preserve the stop instruction independently. Require evidence that a provider actually applied it.
 
-The illustrative plan moves from $420 to $159 per month. Preserve the stop instruction independently. Require evidence that a provider actually applied it.
+**Change one input.** Withdraw access to the supporting message. Hold the unsupported suggestion without restarting marketing.
 
-**Change one input**
-
-Withdraw access to the supporting message. Hold the unsupported suggestion without restarting marketing.
+[Map your inputs](https://github.com/ai-gtm-co/reply-desk/blob/main/docs/bring-your-data.md) &nbsp; · &nbsp; [Read the output](https://github.com/ai-gtm-co/reply-desk/blob/main/docs/example-decision.json) &nbsp; · &nbsp; [Reply rules](https://github.com/ai-gtm-co/reply-desk/blob/main/engine.mjs)
 
 ## Forecast Backtest
 
@@ -52,13 +46,11 @@ Withdraw access to the supporting message. Hold the unsupported suggestion witho
 
 The challenger finds two early wins. The baseline finds two later wins at the same review budget.
 
-**Decision**
+**Decision.** The overall result is tied at two captured wins each. Changing the tie order at the final review slot puts the challenger between one win behind and a tie. Keep the current ranking.
 
-The overall result is tied at two captured wins each. Unresolved outcomes leave the incremental range between minus one and zero. Keep the decision open.
+**Change one input.** Hide later outcomes from the early decision. Compare the same populations, capacity and cutoffs before scoring either method.
 
-**Change one input**
-
-Hide later outcomes from the early decision. Compare the same populations, capacity and cutoffs before scoring either method.
+[Map your inputs](https://github.com/ai-gtm-co/forecast-backtest/blob/main/docs/bring-your-data.md) &nbsp; · &nbsp; [Read the output](https://github.com/ai-gtm-co/forecast-backtest/blob/main/docs/example-decision.json) &nbsp; · &nbsp; [Ranking logic](https://github.com/ai-gtm-co/forecast-backtest/blob/main/forecast/capacity.py)
 
 ## Keep exploring
 

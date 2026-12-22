@@ -4,7 +4,7 @@
 
 The library organizes 121 skills into eight packs. The 29 playbooks connect the 116 runnable checks. Five additional procedures require human judgment. Choose the smallest pack that addresses your current problem.
 
-In a complete copy of Revenue Skills, run the commands below from its root. The profile itself contains the field notes.
+In a complete copy of [Revenue Skills](https://github.com/ai-gtm-co/revenue-skills), run the commands below from its root. The profile itself contains the field notes.
 
 ~~~sh
 python -I -B -S gtm.py pack
@@ -12,6 +12,8 @@ python -I -B -S gtm.py pack migration --to ../crm-review
 ~~~
 
 ## CRM migration and data quality
+
+[Open the full pack and its skills](https://github.com/ai-gtm-co/revenue-skills/blob/main/TEAMS.md#crm-migration-and-data-quality)
 
 **Can the team switch systems without changing account ownership or dropping an event?**
 
@@ -25,6 +27,8 @@ python -I -B -S gtm.py pack migration
 
 ## Inbound and territory operations
 
+[Open the full pack and its skills](https://github.com/ai-gtm-co/revenue-skills/blob/main/TEAMS.md#inbound-and-territory-operations)
+
 **Can the right owner act before the original deadline?**
 
 Bring dated arrivals, available territories, access decisions, delivery records and the original response clock. Keep the restriction in force if reachability, permission or ownership is unclear.
@@ -36,6 +40,8 @@ python -I -B -S gtm.py pack inbound
 ~~~
 
 ## Demand generation and lifecycle
+
+[Open the full pack and its skills](https://github.com/ai-gtm-co/revenue-skills/blob/main/TEAMS.md#demand-generation-and-lifecycle)
 
 **Which campaigns deserve another dollar once the conversion window closes?**
 
@@ -49,6 +55,8 @@ python -I -B -S gtm.py pack growth
 
 ## Sales engineering and enablement
 
+[Open the full pack and its skills](https://github.com/ai-gtm-co/revenue-skills/blob/main/TEAMS.md#sales-engineering-and-enablement)
+
 **Can a seller make this claim to this account and still deliver the promised demo?**
 
 Bring the buyer brief, permitted source editions, cited claims and current specialist availability. Withhold unsupported claims. Recheck permissions and capacity before making a commitment.
@@ -60,6 +68,8 @@ python -I -B -S gtm.py pack sales
 ~~~
 
 ## Pipeline and forecast management
+
+[Open the full pack and its skills](https://github.com/ai-gtm-co/revenue-skills/blob/main/TEAMS.md#pipeline-and-forecast-management)
 
 **Would the forecast survive the data cutoff and the same staffing budget?**
 
@@ -73,6 +83,8 @@ python -I -B -S gtm.py pack forecast
 
 ## Deal desk and revenue accounting
 
+[Open the full pack and its skills](https://github.com/ai-gtm-co/revenue-skills/blob/main/TEAMS.md#deal-desk-and-revenue-accounting)
+
 **Which offer fits the constraints, and what should finance reconcile after booking?**
 
 Bring time-limited approvals, contribution, fulfillment capacity, billing schedules, cash receipts and contract changes. Escalate expired terms and separate booked, billed, collected and recognized amounts.
@@ -85,6 +97,8 @@ python -I -B -S gtm.py pack commercial
 
 ## Renewal and expansion
 
+[Open the full pack and its skills](https://github.com/ai-gtm-co/revenue-skills/blob/main/TEAMS.md#renewal-and-expansion)
+
 **Where does a renewal need intervention before a commercial exception becomes necessary?**
 
 Bring the renewal calendar, usage, onboarding evidence, entitlement history and permitted concessions. Hold an expansion recommendation if identity, contract scope or the renewal baseline is unresolved.
@@ -96,6 +110,8 @@ python -I -B -S gtm.py pack retention
 ~~~
 
 ## Revenue data and automation
+
+[Open the full pack and its skills](https://github.com/ai-gtm-co/revenue-skills/blob/main/TEAMS.md#revenue-data-and-automation)
 
 **Can a workflow absorb late data, retries and manual review within its capacity?**
 

@@ -1,38 +1,52 @@
 <h1><picture>
   <source media="(max-width: 600px)" srcset="images/overview-small.svg">
-  <img src="images/overview.svg" width="1200" alt="ai-gtm.co. Local revenue engineering tools. Follow a signal from acquisition to review.">
+  <img src="images/overview.svg" width="1200" alt="ai-gtm.co · Revenue workflows you can run. 121 skills, 29 playbooks and eight team packs.">
 </picture></h1>
 
-[**Choose a team**](teams.md) &nbsp; · &nbsp; [Four worked decisions](work.md) &nbsp; · &nbsp; [Reconcile a close](#what-really-moved-on-friday) &nbsp; · &nbsp; [Practice cases](practice.md)
+**Bring a CRM export, a campaign report or last week’s forecast.** Start with the question your team needs to settle. Each workflow names the records it needs, the decision it can support and what a person still has to verify.
 
-**Start with a decision your team has to make this week.** Revenue Skills includes 116 runnable checks, five human procedures and 29 playbooks. The eight [team packs](teams.md) let you take only the folders your team needs.
+[**Revenue Skills**](https://github.com/ai-gtm-co/revenue-skills) &nbsp; · &nbsp; [Download a team pack](https://github.com/ai-gtm-co/revenue-skills/releases/tag/v0.3.0) &nbsp; · &nbsp; [Choose by role](teams.md) &nbsp; · &nbsp; [Warehouse models](https://github.com/ai-gtm-co/revenue-skills/tree/main/warehouse)
 
-[Open Revenue Skills](https://github.com/ai-gtm-co/revenue-skills) · [Download the library or a team pack](https://github.com/ai-gtm-co/revenue-skills/releases/tag/v0.3.0)
+## Start with the work on your desk
 
-## What really moved on Friday?
+| What happened | Bring | Open |
+| --- | --- | --- |
+| A CRM import changed the owner of a deal. | Source and destination rows, stable IDs and an independent account roster. | [Revenue Skills](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/bring-your-data.md) |
+| The pipeline number jumped after a stage change. | Two opportunity snapshots and both versions of the inclusion rule. | [Weekly Close](https://github.com/ai-gtm-co/weekly-close/blob/main/docs/pipeline-diff.md) |
+| A buyer changed a quote and opted out in one reply. | Coded reply events, contact IDs and current channel preferences. | [Reply Desk](https://github.com/ai-gtm-co/reply-desk/blob/main/docs/inbox-to-crm.md) |
+| A new forecast ranking needs to earn its place. | Historical scores, outcomes known by the cutoff and weekly review capacity. | [Forecast Backtest](https://github.com/ai-gtm-co/forecast-backtest/blob/main/docs/bring-your-data.md) |
 
-Reported pipeline increased by **$5,922.99**. The reporting team also started including discovery. How much growth would last Friday’s rules have shown?
+## How much of Friday’s growth was real?
+
+In this fictional close the dashboard shows a **$5,922.99** increase in pipeline. The team started counting discovery deals this week. Sales operations needs to explain both changes before finance signs off.
 
 <picture>
   <source media="(max-width: 600px)" srcset="images/decision-small.svg">
-  <img src="images/decision.svg" width="940" alt="New deals $5,500. Resized deals minus $1,377.01. Movement $4,122.99 and a $1,800 rule change.">
+  <img src="images/decision.svg" width="940" alt="Fictional weekly close. New deals add $5,500, resizing subtracts $1,377.01 and the definition change adds $1,800.">
 </picture>
 
-Hold the opening rule fixed. New deals added $5,500 and existing ones shrank by $1,377.01. That leaves **$4,122.99 of movement**. The changed definition accounts for the remaining $1,800. Keep a separate €75.19 exception with its owner until the original record is found.
+Under last Friday’s rule, new deals and resizing contributed **$4,122.99**. Counting discovery contributed the other **$1,800**. The team can explain the dollar bridge and still hold the close for an unresolved euro exception. Each currency needs its own reconciliation.
 
-[Change the rule offline](Review.html) · [Compare two rules on a separate example](review.md)
+[Inspect the calculation](https://github.com/ai-gtm-co/weekly-close/blob/main/cases/weekly/bridge.py) · [Run a close with your own files](https://github.com/ai-gtm-co/weekly-close/blob/main/docs/bring-your-data.md) · [Try another definition](review.md)
 
-## Four places to start
+## Build the workflow around a decision
 
-| Question | Worked decision |
-| --- | --- |
-| Would a missing row make an audit look cleaner? | [Revenue Skills](https://github.com/ai-gtm-co/revenue-skills) reconciles five warnings to two accounts and $470 of exposure. |
-| Which version of the close did the team sign? | [Weekly Close](https://github.com/ai-gtm-co/weekly-close) separates business movement from a change in definition. |
-| Did a correction remove a marketing stop? | [Reply Desk](https://github.com/ai-gtm-co/reply-desk) keeps the stop when a buyer changes 41 seats to nine. |
-| Should a challenger replace the ranking? | [Forecast Backtest](https://github.com/ai-gtm-co/forecast-backtest) tests the same weekly capacity and carries unresolved outcomes into the comparison. |
+**Growth and demand generation.** Pair the exact ad and landing page with their approval. Check whether the campaign has had time to convert before reallocating spend. Follow attributed deals through invoice and payment records.
 
-## Bring your own evidence
+[Creative clearance](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-creative-clearance) · [Sequence health](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-sequence-health) · [Follow the same $1,385 under two credit rules](https://github.com/ai-gtm-co/revenue-skills#which-campaign-earned-the-sale)
 
-The library works on local files. For structured checks, map the columns you have, declare the unit for each amount, and reconcile against a roster from a separate owner. Share the decision privately. The meeting agenda flags missing checks without counting the same commercial exposure twice.
+**Inbound and sales operations.** Separate arrival, assignment, acceptance and first human response. A timely automated reply can hide a lead that no seller has accepted.
 
-The worked cases are fictional. A completed calculation still needs an owner. Download the profile files to try the interactive example or [search the handbook](Handbook.html). [Design credits](design/README.md)
+[Check owner acceptance](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-owner-acceptance) · [Audit response times](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-lead-response) · [Review a mixed reply](https://github.com/ai-gtm-co/reply-desk)
+
+**Forecast and retention.** Rebuild the deal as the team knew it at the cutoff. Keep forecast errors separate from seller prioritization. Anchor renewal work to notice dates and contract versions.
+
+[Backtest a ranking](https://github.com/ai-gtm-co/forecast-backtest) · [Review calibration](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-forecast-audit) · [Build a renewal queue](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-renewal-calendar)
+
+## Use a private export
+
+Start with the [field contracts](https://github.com/ai-gtm-co/revenue-skills/blob/main/schemas/README.md). Keep extracts outside the checkout. Map the columns, declare units and cutoffs, and reconcile record counts to a source you trust. Review the resulting holds with the person who owns the decision.
+
+The library contains 116 local checks and five human procedures. Examples are fictional. The tools do not contact buyers or update live systems.
+
+[Four worked decisions](work.md) · [Browse the 29 playbooks](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/README.md) · [Offline handbook](Handbook.html) · [Design credits](design/README.md)
