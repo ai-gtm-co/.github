@@ -5,50 +5,43 @@
   <img src="images/overview.svg" width="1280" alt="ai-gtm.co · 121 skills for GTM agents. Eight team packs and 29 playbooks cover acquisition, sales, operations and retention.">
 </picture></h1>
 
-**Give a revenue agent a job your team does every week.** Find the demo requests that still need a human reply. Explain why the pipeline moved. Flag renewals where the notice date comes before the next account review.
+**Give an agent the next piece of revenue work you need done.** Find the demo requests still waiting for a person. Turn a buyer’s reply into a handoff for the account owner. Explain which deals changed the forecast before the team meets.
 
-[**Revenue Skills**](https://github.com/ai-gtm-co/revenue-skills) · [Install one skill](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/agents.md#install-a-folder) · [Choose a team pack](teams.md) · [Browse all 121 skills](https://github.com/ai-gtm-co/revenue-skills/blob/main/CATALOG.md)
+[**Revenue Skills**](https://github.com/ai-gtm-co/revenue-skills) includes **121 skills, 29 playbooks and 8 team packs**. Install a single skill in your agent or run a review locally with your own exports.
 
-## Who needs a call right now?
+[Install a skill](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/agents.md#install-a-folder) · [Choose by team](teams.md) · [Browse the catalog](https://github.com/ai-gtm-co/revenue-skills/blob/main/CATALOG.md) · [Download team packs](https://github.com/ai-gtm-co/revenue-skills/releases/tag/v0.3.0)
 
-Give an agent the [lead response skill](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-lead-response), the intake export, staffing calendar and reply log. Here’s a request you can use with the [sample files](https://github.com/ai-gtm-co/revenue-skills/tree/main/examples/agent-inbound).
+## Where to start
 
-> Use $gtm-lead-response to prepare the 10:15 UTC handoff. Our target is 15 staffed minutes. Put people still waiting first. Separate late replies from open work and show the events behind each decision. Keep the queue private and leave ownership unchanged.
+**Growth and outbound.** Find accounts with a fresh reason to buy. Check [signal quality](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-signal-lineage), [creative approvals](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-creative-clearance) and [sequence health](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-sequence-health). Follow campaign credit through [invoices and payments](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/campaigns.md) before changing spend.
+
+**Inbound and sales.** [Build the response queue](inbound.md) from arrivals, shifts and replies. Check [owner acceptance](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-owner-acceptance). Use [Reply Desk](https://github.com/ai-gtm-co/reply-desk) to separate a request for a revised quote from an instruction to stop marketing.
+
+**Pipeline and finance.** [Weekly Close](https://github.com/ai-gtm-co/weekly-close) reconciles new deals, changes in value and shifts in reporting rules. [Forecast Backtest](https://github.com/ai-gtm-co/forecast-backtest) tests whether a new ranking would have put better opportunities in front of managers with the same hours available.
+
+**Customer revenue.** Build a [renewal calendar](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-renewal-calendar) around notice dates and contract revisions. Check [expansion signals](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-expansion-signals) before asking the seller to open a new opportunity.
+
+## Give an agent its first assignment
+
+Install the [lead response skill](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-lead-response) and point your agent at the [sample exports](https://github.com/ai-gtm-co/revenue-skills/tree/main/examples/agent-inbound).
+
+> Use $gtm-lead-response to prepare the 10:15 UTC handoff. Our target is 15 staffed minutes. Put buyers still waiting first. Separate late replies from open work. Cite the events behind each decision and leave ownership unchanged.
 
 <picture>
   <source media="(max-width: 660px)" srcset="images/inbound-small.svg">
   <img src="images/inbound.svg" width="1120" alt="Example at 10:15 UTC. D02 is still waiting at 44 staffed minutes and D05 is due at 15. People replied to D03 at 17 minutes, D01 at 15 and D04 at 2.">
 </picture>
 
-**D02 goes first.** A bot replied in a minute. The buyer has now waited 44 staffed minutes for a person. D05 just reached the target and needs a rep too.
+The shift lead gets two buyers to follow up with. One has waited 44 staffed minutes. The other just reached 15. A third buyer received a late reply and belongs in the coaching review.
 
-D01 waited 15 staffed minutes too. Seven fell before a break and eight after it. A rep replied exactly on time, so D01 stays out of the callback queue.
+[**Run the handoff**](inbound.md) · [Map your CSVs](inbound.md#use-your-own-exports) · [Compare four operating decisions](work.md)
 
-[**Run the five leads**](inbound.md) · [Map your own CSVs](inbound.md#use-your-own-exports) · [Inspect the clock](https://github.com/ai-gtm-co/revenue-skills/blob/main/skills/gtm-lead-response/scripts/run.py)
+## Build a repeatable workflow
 
-## From a campaign to a revenue review
+Start with the [data contracts](https://github.com/ai-gtm-co/revenue-skills/tree/main/schemas) and map a private export. The [warehouse models](https://github.com/ai-gtm-co/revenue-skills/tree/main/warehouse) keep opportunities, orders and payments separate so one invoice cannot multiply pipeline. Use the [integration patterns](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/patterns.md) to define the owner, review cutoff and recovery steps.
 
-**Which campaign deserves more budget?** In the [attribution example](https://github.com/ai-gtm-co/revenue-skills#which-campaign-earned-the-sale), switching to last touch gives the webinar $695 more credit. Buyers paid the same $1,385. Reconcile payments to invoices, then compare [margin against a holdout](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-campaign-margin) before moving spend.
+For an agent that needs to coordinate work across a whole account, explore [Motive Graph](https://github.com/MotiveGraph). Its components model what a change affects, which actions are authorized and how to verify delivery.
 
-**Who should follow up?** A buyer asks for a revised quote and opts out of marketing in the same reply. [Reply Desk](https://github.com/ai-gtm-co/reply-desk/blob/main/docs/inbox-to-crm.md) separates the quote request from the channel restriction. The account owner can prepare the revision while marketing stays paused.
+**Operating limits.** Of the 121 skills, 116 run local checks and five guide human review. The examples use fictional data. The scripts leave live systems untouched. Confirm how your agent handles private files and output before using business data.
 
-**How much did pipeline grow?** In this sample [Weekly Close](https://github.com/ai-gtm-co/weekly-close), the dashboard rose by $5,922.99. Finance needs to know how much came from a change in the reporting rule.
-
-<picture>
-  <source media="(max-width: 600px)" srcset="images/decision-small.svg">
-  <img src="images/decision.svg" width="940" alt="New deals add $5,500 and resizing subtracts $1,377.01. Under the previous rule the increase is $4,122.99. Including discovery adds $1,800.">
-</picture>
-
-Keep last week’s rule and the increase is **$4,122.99**. Counting discovery adds the remaining **$1,800**. [Run the bridge on two exports](https://github.com/ai-gtm-co/weekly-close/blob/main/docs/friday.md) or [change the definition](review.md).
-
-**Which deals earn a manager’s time?** Give two rankings the same number of review slots. [Forecast Backtest](https://github.com/ai-gtm-co/forecast-backtest) uses the evidence available at each cutoff and shows whether a different tie order reverses the result.
-
-## Build it into your stack
-
-- [**The skill catalog**](https://github.com/ai-gtm-co/revenue-skills/blob/main/catalog.json) gives each skill a request, input mode and entry point. Install the entire skill folder so the agent can read the references and run its checks.
-- [**29 playbooks**](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/README.md) connect the reviews. Start with a [connector handoff](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/patterns.md) or combine exceptions into a [meeting agenda](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/agenda.md).
-- [**Warehouse models**](https://github.com/ai-gtm-co/revenue-skills/tree/main/warehouse) keep opportunities, orders, invoices and applied cash at their own grain. Check keys, counts and currency totals before joining them.
-
-Of the 121 skills, 105 accept mapped CSVs, 11 run on specialized inputs and five guide a human review. The examples use fictional records. The scripts run locally and leave live systems untouched. Check where your agent sends files and tool output before using private data.
-
-[Four worked reviews](work.md) · [Download team packs](https://github.com/ai-gtm-co/revenue-skills/releases/tag/v0.3.0) · [Offline handbook](Handbook.html) · [Design credits](design/README.md)
+[Playbooks](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/README.md) · [Offline handbook](Handbook.html) · [Design credits](design/README.md)

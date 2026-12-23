@@ -1,8 +1,21 @@
-# Four reviews for a revenue team
+# Revenue workflows for an operating week
 
-[Profile](README.md) · [Run an inbound handoff](inbound.md) · [Offline case](Review.html) · [Additional scenarios](practice.md)
+[ai-gtm.co](README.md) · [Choose a team pack](teams.md) · [Agent setup](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/agents.md) · [Warehouse models](https://github.com/ai-gtm-co/revenue-skills/tree/main/warehouse)
 
-Start with the decision, then compare the output to the underlying records. Each case uses a separate fictional population. The links lead to the input contract, a saved result and the implementation.
+**Start with the decision someone has to make.** The four repos below cover different points in a revenue team’s week. Each works with its own inputs. The examples use separate fictional datasets.
+
+## What to run and when
+
+- **Before the shift.** Use [Revenue Skills](https://github.com/ai-gtm-co/revenue-skills) to turn arrivals, staffed hours and replies into a [queue for the shift lead](inbound.md). At migration time, use the same library to reconcile identity, ownership and permissions.
+- **When a buyer replies.** [Reply Desk](https://github.com/ai-gtm-co/reply-desk) turns a coded conversation into proposed CRM changes, contact restrictions and questions for a human.
+- **Before a forecast call.** [Weekly Close](https://github.com/ai-gtm-co/weekly-close) produces a bridge from the opening pipeline to the current one. Give finance the movement by currency and route exceptions to the people who can resolve them.
+- **Before changing the queue.** [Forecast Backtest](https://github.com/ai-gtm-co/forecast-backtest) holds seller capacity fixed so differences in ranking can be evaluated fairly.
+
+## Connect the reviews
+
+Start with a [column map](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/projection.md) and an independent roster of expected IDs. Keep raw exports private and record the cutoff used for each decision. The [integration patterns](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/patterns.md) show how to pass results to an owner and recover from a failed delivery.
+
+For account-level coordination, [Motive Graph](https://github.com/MotiveGraph) models dependencies, deadlines and execution permissions. Its [component guide](https://github.com/MotiveGraph/.github/blob/main/profile/work.md) explains what each local tool verifies.
 
 ## Revenue Skills
 
@@ -19,6 +32,11 @@ A4 and A5 share an external key after case normalization. They carry $250 and $2
 ## Weekly Close
 
 **What changed on the same reporting rule?**
+
+<picture>
+  <source media="(max-width: 600px)" srcset="images/decision-small.svg">
+  <img src="images/decision.svg" width="940" alt="New deals add $5,500 and resizing subtracts $1,377.01. Under the previous rule the increase is $4,122.99. Including discovery adds $1,800.">
+</picture>
 
 New deals add $5,500. Existing deals shrink by $1,377.01. The report also starts including discovery.
 
