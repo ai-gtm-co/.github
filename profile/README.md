@@ -29,6 +29,12 @@ Under last Friday’s rule, new deals and resizing contributed **$4,122.99**. Co
 
 [Inspect the calculation](https://github.com/ai-gtm-co/weekly-close/blob/main/cases/weekly/bridge.py) · [Run a close with your own files](https://github.com/ai-gtm-co/weekly-close/blob/main/docs/bring-your-data.md) · [Try another definition](review.md)
 
+For your own review, [map two ordinary exports](https://github.com/ai-gtm-co/weekly-close/blob/main/docs/friday.md). Give finance the currency breakdown and each seller only their open questions. The next week keeps the original deadlines.
+
+## Which campaign gets the budget?
+
+First touch gives search $745. Last touch gives it $100. Customers paid the same $1,385 either way. [Compare attribution on your own exports](https://github.com/ai-gtm-co/revenue-skills/blob/main/skills/gtm-campaign-attribution/references/attribution.md) and [check the invoice trail](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/campaigns.md) before reallocating spend.
+
 ## Build the workflow around a decision
 
 **Growth and demand generation.** Pair the exact ad and landing page with their approval. Check whether the campaign has had time to convert before reallocating spend. Follow attributed deals through invoice and payment records.
