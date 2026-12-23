@@ -4,9 +4,12 @@
 
 The pipeline chart holds the original inclusion rule fixed before showing the effect of the revised definition.
 
+The header adapts the revenue system drawing from ai-gtm.co. The [inbound example](../inbound.md) measures staffed time until a human response or the reporting cutoff. An open arrow marks a lead still waiting. A circle marks a completed reply.
+
 | Illustration | Wide layout | Phone layout |
 | --- | --- | --- |
 | Header | [View wide](../images/overview.svg) | [View narrow](../images/overview-small.svg) |
+| Staffed response times | [View wide](../images/inbound.svg) | [View narrow](../images/inbound-small.svg) |
 | Reporting bridge | [View wide](../images/decision.svg) | [View narrow](../images/decision-small.svg) |
 
 The narrow drawings have their own typesetting. When reviewing changes, check both widths, the text alternative and the numerical labels against the underlying decision.

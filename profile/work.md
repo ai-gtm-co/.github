@@ -1,6 +1,6 @@
 # Four reviews for a revenue team
 
-[Profile](README.md) · [Offline case](Review.html) · [Additional scenarios](practice.md)
+[Profile](README.md) · [Run an inbound handoff](inbound.md) · [Offline case](Review.html) · [Additional scenarios](practice.md)
 
 Start with the decision, then compare the output to the underlying records. Each case uses a separate fictional population. The links lead to the input contract, a saved result and the implementation.
 
