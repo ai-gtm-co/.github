@@ -7,9 +7,9 @@
 
 **Give an agent the next piece of revenue work you need done.** Find the demo requests still waiting for a person. Turn a buyer’s reply into a handoff for the account owner. Explain which deals changed the forecast before the team meets.
 
-[**Revenue Skills**](https://github.com/ai-gtm-co/revenue-skills) includes **121 skills, 29 playbooks and 8 team packs**. Install a single skill in your agent or run a review locally with your own exports.
+[**Revenue Skills**](https://github.com/ai-gtm-co/revenue-skills) includes **121 skills, 29 playbooks, 8 roles and 8 team packs**. Start with a [focused role](https://github.com/ai-gtm-co/revenue-skills/blob/59ce62885a39c4593cd00ea7f3ef42277080d511/TEAMS.md#start-small-with-a-role) for a single job, or install a full team pack. Review your own exports locally and keep the source rows behind each decision.
 
-[Install a skill](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/agents.md#install-a-folder) · [Choose by team](teams.md) · [Browse the catalog](https://github.com/ai-gtm-co/revenue-skills/blob/main/CATALOG.md) · [Download team packs](https://github.com/ai-gtm-co/revenue-skills/releases/tag/v0.3.0)
+[Install a skill](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/agents.md#install-a-folder) · [Choose by team](teams.md) · [Browse the catalog](https://github.com/ai-gtm-co/revenue-skills/blob/main/CATALOG.md) · [Packaged releases](https://github.com/ai-gtm-co/revenue-skills/releases)
 
 ## Where to start
 
