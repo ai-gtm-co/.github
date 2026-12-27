@@ -18,11 +18,18 @@
 | [One opportunity export](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/pipeline-call.md) | What needs chasing before the pipeline call? | Overdue dates, ownership gaps and coverage by check |
 | [An inbound CSV](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/standup.md) | Who already has a listed owner? | Conflicting IDs, restrictions and records to resolve |
 | [Two pipeline snapshots](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/week.md) | What moved this week? | Slips, transfers, missing records and changes to stage rules |
+| [Event bookings and spend](https://github.com/ai-gtm-co/revenue-skills/blob/ac134d21c754b9385d2c58b3681222073fe2aa2b/docs/attendance.md) | What did each confirmed attendee cost? | Five CSV exports, repeat bookings, cancellations and months with spend but no events |
 | [Campaign history](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/marketing.md) | Would a different credit rule change the spending discussion? | Late touches, coverage gaps and approval dates |
 | [Renewal records](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/team.md#renewal) | Which notice needs a decision first? | Signed terms and deadlines |
 | [Historical rankings](https://github.com/ai-gtm-co/forecast-backtest) | Would a new queue improve our picks? | Dated outcomes at the same review capacity |
 
 Use the current [Revenue Skills source](https://github.com/ai-gtm-co/revenue-skills) for the first three guides. Start with fictional records. Keep real files and private results in approved storage.
+
+**Try the attendance example** from the Revenue Skills source root with Python 3.12. The three fictional scans represent two people. A later month adds spend even though nobody attended that month.
+
+~~~sh
+python -I -B -S attendance.py --csv-dir examples/attendance-csv
+~~~
 
 ## Where to start
 
