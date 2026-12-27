@@ -11,6 +11,19 @@
 
 [Install a skill](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/agents.md#install-a-folder) · [Choose by team](teams.md) · [Browse the catalog](https://github.com/ai-gtm-co/revenue-skills/blob/main/CATALOG.md) · [Packaged releases](https://github.com/ai-gtm-co/revenue-skills/releases)
 
+## What do you have open?
+
+| File in hand | First decision | Evidence to inspect |
+| --- | --- | --- |
+| [One opportunity export](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/pipeline-call.md) | What needs chasing before the pipeline call? | Overdue dates, ownership gaps and coverage by check |
+| [An inbound CSV](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/standup.md) | Who already has a listed owner? | Conflicting IDs, restrictions and records to resolve |
+| [Two pipeline snapshots](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/week.md) | What moved this week? | Slips, transfers, missing records and changes to stage rules |
+| [Campaign history](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/marketing.md) | Would a different credit rule change the spending discussion? | Late touches, coverage gaps and approval dates |
+| [Renewal records](https://github.com/ai-gtm-co/revenue-skills/blob/main/docs/team.md#renewal) | Which notice needs a decision first? | Signed terms and deadlines |
+| [Historical rankings](https://github.com/ai-gtm-co/forecast-backtest) | Would a new queue improve our picks? | Dated outcomes at the same review capacity |
+
+Use the current [Revenue Skills source](https://github.com/ai-gtm-co/revenue-skills) for the first three guides. Start with fictional records. Keep real files and private results in approved storage.
+
 ## Where to start
 
 **Growth and outbound.** Find accounts with a fresh reason to buy. Check [signal quality](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-signal-lineage), [creative approvals](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-creative-clearance) and [sequence health](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-sequence-health). Follow campaign credit through [invoices and payments](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/campaigns.md) before changing spend.
