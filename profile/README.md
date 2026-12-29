@@ -31,6 +31,8 @@ Use the current [Revenue Skills source](https://github.com/ai-gtm-co/revenue-ski
 python -I -B -S attendance.py --csv-dir examples/attendance-csv
 ~~~
 
+**What if an agent leaves out its citation?** Put the `main` sources for [Forecast Backtest](https://github.com/ai-gtm-co/forecast-backtest/blob/f4a0ff1d0f34ad170940e9b6cdf09c80a028d39d/checks/check_history_coverage.py) and [Revenue Skills](https://github.com/ai-gtm-co/revenue-skills/tree/db159571c3708c37a927a05b005aad974559e8be) side by side as `forecast-backtest` and `revenue-skills`. From `forecast-backtest`, run `python -I -B -S checks/check_history_coverage.py` with Python 3.12. The fictional replay rejects an uncited action even when the decision matches. This check came after v0.4.0.
+
 ## Where to start
 
 **Growth and outbound.** Find accounts with a fresh reason to buy. Check [signal quality](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-signal-lineage), [creative approvals](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-creative-clearance) and [sequence health](https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-sequence-health). Follow campaign credit through [invoices and payments](https://github.com/ai-gtm-co/revenue-skills/blob/main/workflows/campaigns.md) before changing spend.
